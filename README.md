@@ -86,7 +86,7 @@ All work was performed in **Python 3.14.0** using **Jupyter Notebooks**.
 
 ### Data Cleaning
 - Compared dataset row counts and identified a large discrepancy  
-- Checked for null values (none found)  
+- Checked for null values and duplicate rows (none found)  
 - Determined discrepancy caused by repeated time intervals for multiple inverters  
 - Confirmed datetime alignment between datasets  
 
